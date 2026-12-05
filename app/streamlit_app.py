@@ -91,9 +91,17 @@ with try_tab:
             else:
                 coder = KeywordCoder(codebook)
             with st.spinner("Scrubbing and coding..."):
-                coded = coder.code(t.segments)
+                try:
+                    coded = coder.code(t.segments)
+                except Exception as e:  # model unavailable: bad key, outage, rate limit
+                    st.warning(
+                        f"The live model could not be reached ({type(e).__name__}), so the "
+                        "keyword baseline coded this instead."
+                    )
+                    coder = KeywordCoder(codebook)
+                    coded = coder.code(t.segments)
             stats = getattr(coder, "stats", None)
-            if stats and can_live:
+            if stats and isinstance(coder, ModelCoder):
                 daily.record(stats.cost_usd)
                 st.session_state["runs"] += 1
             by_id = {c.segment_id: c for c in coded}
