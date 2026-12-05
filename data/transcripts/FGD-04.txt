@@ -1,0 +1,25 @@
+# id: FGD-04
+# type: FGD, young mothers 20-23
+# synthetic: yes, all people and places invented
+MOD: Unapohitaji huduma kwa ajili yako au mtoto, ni nini kinarahisisha au kinafanya iwe ngumu?
+P1: Kwangu, kila nikiwa na shida, kuna aunty yangu ambaye huniletea unga na kuniambia nisiwe na wasiwasi, ako tu nyuma yangu. Lakini yule jamaa wa mtoto hata sijui ako wapi, simu hapokei tangu nijifungue.
+P1: Kuna dada mmoja ambaye pia ni mama kijana, alinishika mkono akanipeleka kwa ile ofisi ya vijana pale mjini. Nikashangaa kupata kwamba vile vitu nilikuwa nikilipia kule kwingine ni bure kabisa huko.
+P3: Eh, nimekubaliana na wewe, hiyo ni kweli kabisa. Wacha tuendelee tu.
+MOD: Tueleze kuhusu kurudi shuleni au kuendelea na masomo.
+P1: Sawa, asante sana. Wairimu, unaweza kuendelea kama una la kuongeza.
+P1: Mimi nilitaka kurudi shule baada ya kujifungua, lakini sikujua kama kuna sera inayoruhusu mama kurudi. Mwalimu mkuu hakuniambia, na ada ilikuwa bado shida, nikaacha masomo.
+P2: Nikipata mtu wa kukaa na mtoto, ndio naweza kwenda shule. Lakini wanaume na hata walimu wanasema nimejiharibia maisha, na wengine wananionyesha vidole nikipita.
+MOD: Watu wanaokuzunguka wanakuchukuliaje?
+P3: Mama yangu anakataa kukaa na mtoto kwa sababu anasema ni mzigo, na sina pesa ya kulipa mtu wa kunisaidia. Kwa hivyo siwezi kutafuta kazi, na mimi hukaa tu nyumbani bila income.
+P5: Siku hizi nahisi stress sana na huwa napata wasiwasi usiku. Wakati mwingine nahisi niko peke yangu kabisa na sioni kesho nzuri.
+MOD: Unapata msaada wapi?
+P5: Mimi niko Achola village, na kliniki iko mbali sana, naweza kutumia masaa matatu kufika. Nauli ya boda ni ghali, na mara nyingine sina.
+P2: Kwa kweli, kliniki iko mbali kutoka kwetu na nauli ni shida. Na ukifika, watu wa mtaa wanakusema vibaya kwa sababu ya kuwa na mtoto mdogo.
+P3: Kule hospitali, nesi alinifokea mbele ya watu akisema 'wasichana wadogo mnajileta tu hapa'. Nilihisi kudharauliwa na sikurudi kwa wiki nyingi.
+MOD: Umekuwa ukijisikiaje siku hizi?
+P2: Mimi, mume wangu na wazazi wake wananisaidia sana. Wananiletea chakula na wananisindikiza kliniki, kwa hivyo sijihisi niko peke yangu kwa hili.
+P1: Yule dada anayeongoza vijana wetu hunipigia simu siku ya clinic na tunapanda gari moja kwa sababu kituo ni kilomita nyingi kutoka kwetu. Tukifika, wahudumu hutuhudumia haraka na kwa heshima, hata hatungoji sana kwenye foleni.
+P4: Siku ya chanjo, huwa naamka alfajiri nikitafuta mtu wa kukaa na mtoto wangu. Halafu kituo kiko kilometa nyingi, kwa hivyo nikikosa mtu, najikuta nimekaa nyumbani siku nzima.
+MOD: Ni nini kingefanya huduma ziwe bora kwa mama wachanga?
+P5: Ningependa watu wa mtaa waache kunitazama kwa macho ya kunidharau nikipita na mtoto. Utasikia wakinong'ona nyuma yangu, 'huyu ndiye yule msichana wa mimba ya mapema', na inauma.
+P1: Rafiki yangu alipata ile huduma ya uzazi wa mpango na ukaguzi wa mtoto bila kulipa, ila mimi nimekuwa nikilipia miezi yote hiyo. Ningependa kuwe na tangazo wazi kule kituoni na kanisani ili kila mama ajue kinachopatikana.

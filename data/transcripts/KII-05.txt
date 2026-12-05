@@ -1,0 +1,19 @@
+# id: KII-05
+# type: KII, secondary school teacher
+# synthetic: yes, all people and places invented
+MOD: When you need care for yourself or the baby, what makes it easy or hard to get it?
+P1: Honestly, money is the biggest thing I see with the girls who come back to us after delivery. Many cannot afford the clinic costs or even buy enough food, so they delay seeking care until things are serious.
+P1: There is a girl in our village who stopped going to the market because people point at her stomach and whisper whenever she passes. Even in church, women move their seats when she sits near them, as if she is a bad example for their daughters.
+MOD: Tell us about going back to school or staying in school.
+P1: One of our girls told me she has been walking around with a heavy heart because her baby is alone at home with a neighbour's child, and she keeps thinking about it during lessons. She also said she only learned last month that the dispensary does immunisation at no charge, and now she wishes she had come earlier.
+P1: A former student told me she went for her check-up and the person at the desk greeted her warmly, explained each step, and called her by name. She said she came out feeling respected and was glad to go back for the next visit.
+MOD: How do people around you treat you?
+P1: Some of the girls tell me their parents have refused to give them even a shilling since the pregnancy, and the baby's father disappeared. Others get a little help from an aunt who sends food and cash when she can.
+MOD: Where do you get help or support?
+P1: There is one girl who left in the middle of the year when she got pregnant, but last term she came to my office with her baby's birth papers and asked to be admitted again. We arranged for her to rejoin her peers and she is now sitting with the candidates.
+P1: One of my former students says a lady from the youth programme visits her every week, helps her talk through her problems and even went with her to book the baby's vaccination. She says it is the first time she felt somebody was on her side.
+MOD: How have you been feeling lately?
+P1: Many girls tell me they are judged all the time for getting pregnant young, and people look at them as if they are lesser than other girls. Some of the teachers even speak badly about them in the staffroom.
+P1: A girl told me she could only attend the training session because her grandmother was free that day to stay with the baby. On other days she misses out because there is nobody at home who can take over.
+MOD: What would make services work better for young mothers?
+P1: If the staff at the health centre greeted the girls kindly and did not make them wait for hours, they would come back more often. Many girls would also feel calmer and more hopeful if they were told clearly what services exist and which ones cost nothing.

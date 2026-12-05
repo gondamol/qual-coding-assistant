@@ -1,0 +1,66 @@
+# Codebook: barriers and supports for adolescent and young mothers using health, school and
+# livelihood services. Synthetic study. Each code has a definition, rules for when to use it
+# and when not to, and keywords the no-model baseline uses (English and Kiswahili).
+name: Young mothers' access to services (synthetic study)
+version: 1
+codes:
+  - id: stigma
+    label: Stigma and judgement
+    definition: Being judged, shamed, gossiped about or treated as lesser because of early pregnancy or motherhood, by anyone (community, family, school, peers).
+    use_when: The speaker describes judgement, shame, insults, gossip or fear of being seen.
+    not_when: Rudeness by health staff that is not about her being a young mother (use health_worker).
+    keywords: [shame, judge, gossip, laugh at, insult, ashamed, embarrass, aibu, kuchekwa, wananicheka, kusengenya, matusi, haya, kudharau]
+  - id: health_worker
+    label: Health worker conduct
+    definition: How clinic or hospital staff treat young mothers, good or bad (respect, rudeness, privacy, waiting, being sent away).
+    use_when: The speaker describes an encounter with a nurse, doctor, CHV or clinic staff.
+    not_when: General mention of a facility with nothing about how staff behaved.
+    keywords: [nurse, doctor, clinic staff, shouted, rude, kind nurse, privacy, muuguzi, daktari, nesi, walinifokea, hospitali]
+  - id: transport
+    label: Transport and distance
+    definition: Distance to services, cost or lack of transport, or time taken to travel.
+    use_when: Fare, boda boda, walking far, no money for transport, travel time.
+    not_when: Money problems not about travel (use money).
+    keywords: [fare, transport, boda, walk, far, distance, matatu, nauli, mbali, kutembea, usafiri, pikipiki]
+  - id: childcare
+    label: Childcare
+    definition: Needing someone to care for the baby or child in order to attend school, work, clinic or meetings.
+    use_when: No one to leave the baby with, carrying the baby to appointments, missing things because of the baby.
+    not_when: General parenting or the baby's health, with no effect on attending something.
+    keywords: [babysit, leave the baby, look after the baby, carry the baby, nobody to watch, kumwacha mtoto, kulea mtoto, kubeba mtoto, hakuna wa kumwangalia]
+  - id: school
+    label: School re-entry and continuation
+    definition: Going back to school, staying in school, dropping out, school fees or school policy after pregnancy.
+    use_when: Any mention of returning to or leaving school, exams, teachers' or the school's response.
+    not_when: Skills training outside formal school (use money for livelihood training).
+    keywords: [school, class, teacher, exam, fees, form one, drop out, shule, darasa, mwalimu, mtihani, karo, kurudi shule]
+  - id: money
+    label: Money and livelihood
+    definition: Lack of money, income, food or work; costs of services; starting a business or earning.
+    use_when: Cannot afford, needs income, food insecurity, business or job, livelihood training.
+    not_when: Transport costs only (use transport); school fees only (use school).
+    keywords: [money, income, afford, business, job, food, hustle, pesa, kipato, chakula, biashara, kazi, hela, doh]
+  - id: family_support
+    label: Family and partner support
+    definition: Support or lack of support from parents, relatives, the baby's father or a partner.
+    use_when: Help, rejection, conflict or abandonment by family or partner.
+    not_when: Support from mentors, peers or groups (use peer_mentor).
+    keywords: [mother, father, parents, family, partner, baby's father, chased, abandoned, mama, baba, wazazi, familia, babake mtoto, alinikataa]
+  - id: mental_health
+    label: Emotional wellbeing
+    definition: Stress, worry, sadness, loneliness, hopelessness, or feeling better and more hopeful.
+    use_when: The speaker describes her feelings or mood, negative or positive.
+    not_when: Shame as a reaction to others' judgement only (use stigma), unless she also describes her own distress.
+    keywords: [stress, worried, sad, lonely, cry, hopeless, depressed, happy now, msongo, huzuni, kulia, upweke, mawazo, nilikuwa na stress]
+  - id: service_info
+    label: Knowing about services
+    definition: Knowing or not knowing what services exist, where they are, whether they are free, or how to use them.
+    use_when: Did not know about a service, learned about it, confusion about eligibility or cost.
+    not_when: Knowing about a service but being blocked by something else (code the barrier).
+    keywords: [didn't know, heard about, information, nobody told, free service, sikujua, habari, sikuambiwa, nilisikia, taarifa]
+  - id: peer_mentor
+    label: Peer and mentor support
+    definition: Support from mentors, peer groups, other young mothers or programme staff.
+    use_when: Mentor visits, group meetings, other mothers helping, being accompanied by a mentor.
+    not_when: Support from family or partner (use family_support).
+    keywords: [mentor, group, other mothers, peers, club, meeting, accompanied, kikundi, wenzangu, mentor wangu, mkutano, dada]

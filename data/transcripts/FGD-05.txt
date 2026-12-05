@@ -1,0 +1,25 @@
+# id: FGD-05
+# type: FGD, young mothers 20-23
+# synthetic: yes, all people and places invented
+MOD: Unapohitaji huduma kwa ajili yako au mtoto, ni nini kinarahisisha au kinafanya iwe ngumu?
+P2: When I walk into the market with my baby on my back, the women go quiet and look me up and down. Last month a neighbour told her daughter, 'Don't end up like that one.' And then you are asking where to get family planning, and I just don't know where to start, I only wait and hope someone will tell me.
+P1: Mimi nikienda kliniki lazima nipate mtu wa kukaa na mtoto wangu nyumbani kwanza. Siku nikikosa jirani wa kumshika, sipigi hatua popote, hata nikiwa na ratiba ya chanjo.
+P5: Kuna msichana mkubwa kutoka Rangwe Mixed Secondary School ambaye huja kuniangalia kila wiki. Hunisikiliza, hunieleza mambo ya mtoto, na kuniambia nisife moyo. Najihisi si peke yangu kwa sababu yake.
+MOD: Tueleze kuhusu kurudi shuleni au kuendelea na masomo.
+P1: Shida yangu kubwa ni pesa. Sina kazi, na hata kununua sabuni na unga wa mtoto ni shida kila wiki.
+P3: Ahsante kwa swali hilo, nimekusikia. Acha nisikilize wenzangu kwanza.
+P4: Kliniki iko upande wa pili wa kilima, na huwezi kufika bila kutoka asubuhi na mapema. Kila mara nikitaka kwenda, mtoto bado ni mdogo sana, nashindwa kumbeba muda wote huo, na hakuna anayebaki naye.
+MOD: Watu wanaokuzunguka wanakuchukuliaje?
+P3: Kwangu changamoto ni usafiri. Zahanati ni mbali sana, na nauli ya pikipiki ni ghali, kwa hiyo mara nyingi napita siku bila kwenda.
+P5: Mimi siku hizi natumia ile ya kulala kwa shangazi, na yule jamaa alipotea tu baada ya mimba. Kula ni mara moja kwa siku, na kuna wakati tunategemea majirani wanaoleta kidogo. Hakuna kitu kinachoingia mfukoni.
+MOD: Unapata msaada wapi?
+P4: Nyumbani walinifukuza nilipoeleza hali yangu, na yule aliyenipa ujauzito hapokei simu zangu tena. Ili nifike hospitali natakiwa kupanda gari mara mbili, na siwezi kulipa.
+P5: Kusema ukweli sijui hata huduma za vijana ziko wapi hapa kwetu. Sijui kama ni bure au kama lazima ulipe, na sijui nianzie wapi.
+P5: Msichana mmoja alinitafutia kikao cha Jumamosi na kunifundisha kusoma tena. Alinisaidia kujaza fomu ya kuniregister upya, na sasa nasoma tena kila siku bila kuogopa kusimama kitabu mkononi.
+MOD: Umekuwa ukijisikiaje siku hizi?
+P5: Wazazi wangu hawataki kunisikia, na baba ya mwanangu ametoweka. Siku hizi nalala njaa mara nyingi na sijui nitapata wapi sabuni ya mtoto, wala nguo zake zinazochakaa.
+P2: Sina msaada wowote kutoka kwa mpenzi wangu. Mama yangu pia amesema nijitegemee, kwa hiyo nimebaki peke yangu kulea.
+P3: Aah, sawa, nimeelewa swali lako. Naomba kidogo tuendelee, nitaongea baadaye.
+MOD: Ni nini kingefanya huduma ziwe bora kwa mama wachanga?
+P4: Ningependa tuwe tukikutana Jumapili na wasichana wengine tuliopitia kama mimi. Tukisimuliana, kila mmoja anapata nguvu, na kuna dada mkubwa anayetupa ushauri wa kila wiki.
+P4: Si rahisi, mtu akiona tu tumbo langu alisema, 'Huyu ameharibu maisha yake.' Hata kanisani wanakaa mbali na mimi. Ukitaka niongee zaidi, nipigie 0751 118 898, ila najua watu wengi wanatuona kama wasio na thamani.

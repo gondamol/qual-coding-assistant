@@ -1,0 +1,19 @@
+# id: KII-01
+# type: KII, nurse at a health centre
+# synthetic: yes, all people and places invented
+MOD: When you need care for yourself or the baby, what makes it easy or hard to get it?
+P1: Kwa kweli, wasichana wengi wa Kamagambo wanaogopa kuja clinic kwa sababu watu wanawaonea na kuwasema vibaya. Wanaitwa majina, mara "mtoto anazaa mtoto", so wengine wanakaa nyumbani badala ya kutafuta care.
+P1: The girls tell me they cannot come for the baby's check-up because there is nobody to leave the child with. Even buying the card and medicine is difficult, and many have dropped out of school because of the fees and the baby.
+MOD: Tell us about going back to school or staying in school.
+P1: My sister had the baby last year and now she sells tomatoes by the roadside every morning. Some days she brings home nothing, and the baby's porridge and the soap she needs have to wait until something comes in.
+P1: Yes, I understand. Thank you for asking me that, I will think about it a bit more.
+MOD: How do people around you treat you?
+P1: Many of them want to return to class, but the school fees are too high and the family has no income. So they stay out of school and try to find small casual work instead.
+MOD: Where do you get help or support?
+P1: Mm, okay, that is fine. Atieno, thank you for sharing and let us continue.
+P1: After I left Kanyadoto Girls Secondary School, I spent most days sitting alone behind the house. At night my mind kept running and I could not sleep, but these days I wake up lighter and I feel I can plan again.
+MOD: How have you been feeling lately?
+P1: I want to go back to school, but I have nobody to keep my baby while I attend lessons. The school also told me they do not take mothers back, so I am just at home with the child.
+P1: When I bring the baby to the clinic, I have to carry her on my back through the long queue because there is nobody to leave her with. Achola, the nurse on duty, was very kind and let me go in first so I did not stay long.
+MOD: What would make services work better for young mothers?
+P1: Last month I left home at dawn and spent two hours on foot with my baby, and by the time I reached the facility my feet were swollen. Then the person at the desk spoke sharply and told me to come back another day, so I went home with nothing.

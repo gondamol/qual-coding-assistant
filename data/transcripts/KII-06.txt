@@ -1,0 +1,19 @@
+# id: KII-06
+# type: KII, parent of a young mother
+# synthetic: yes, all people and places invented
+MOD: Unapohitaji huduma kwa ajili yako au mtoto, ni nini kinarahisisha au kinafanya iwe ngumu?
+P1: Binti yangu alipojifungua aliacha shule kabisa, na sasa tunatafuta njia arudi darasani. Tumeambiwa kuna shule inayokubali wasichana waliojifungua, kwa hiyo tunataka aendelee na masomo yake.
+P1: Kuna wakati nilipita sokoni, Madam Auma akanyamaza kisha akamnong'oneza jirani yake huku wakimtazama binti yangu na mtoto mgongoni. Watu hukaa wakimnyooshea vidole kila anapopita njiani, kana kwamba amefanya kosa lisilosameheka.
+MOD: Tueleze kuhusu kurudi shuleni au kuendelea na masomo.
+P1: Sisi wazazi tumekubaliana kumsaidia ili arudi shule, na baba yake anachangia kidogo kidogo kwa mahitaji yake ya masomo. Ila baba wa mtoto ametoweka kabisa, hatusaidii chochote, kwa hiyo mzigo wa kumrudisha shuleni uko kwetu.
+P1: Usiku mwingi hapati usingizi, anakaa tu kitandani akitazama dari bila kusema neno. Lakini tangu aanze kuhudhuria vikao vya vijana, nimeanza kumwona akitabasamu na kuongea tena nyumbani.
+MOD: Watu wanaokuzunguka wanakuchukuliaje?
+P1: Kliniki ni mbali sana kutoka kwetu, na ili afike kwa wakati inabidi aamke alfajiri na kutoka saa kumi na moja. Mara nyingi akifika amechoka, na akirudi nyumbani jua limeshazama.
+MOD: Unapata msaada wapi?
+P1: Mimi kama mama yake ndiye namsaidia kumtunza mtoto ili yeye aende shule. Lakini siku nikiwa shambani, hana mtu wa kumwachia mtoto, kwa hiyo anakosa vipindi na hata baba yake anasema asubiri tu.
+P1: Kuna siku mtoto alipokuwa mgonjwa tulitoka nyumbani mapema asubuhi, tukapita mashamba na mito mpaka jioni ndipo tukafika hospitali. Miguu ilikuwa imevimba, na tulilazimika kulala kwa jirani njiani kabla ya kurudi.
+MOD: Umekuwa ukijisikiaje siku hizi?
+P1: Mtoto wangu amekaa nyumbani miaka miwili akifikiri mlango umefungwa kwake kabisa. Juzi tu rafiki yangu ndiye alituambia kuna mpango wa serikali unaowaruhusu wasichana kuendelea na masomo bila malipo, na tukaanza kuuliza.
+P1: Anapata wasiwasi mwingi kwa sababu hajui nani atamtunza mtoto akienda kazini au kliniki. Hali hiyo inamfanya awe na huzuni na kujihisi mnyonge kila siku.
+MOD: Ni nini kingefanya huduma ziwe bora kwa mama wachanga?
+P1: Binti yangu angependa kuendelea na masomo, lakini taasisi iliyo karibu inayokubali mama wachanga iko upande wa pili wa kaunti. Safari ya kwenda huko inachukua masaa matatu kila siku, kwa hiyo ni kama haiwezekani kwake.

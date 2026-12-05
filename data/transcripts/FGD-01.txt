@@ -1,0 +1,25 @@
+# id: FGD-01
+# type: FGD, adolescent mothers 15-19
+# synthetic: yes, all people and places invented
+MOD: Unapohitaji huduma kwa ajili yako au mtoto, ni nini kinarahisisha au kinafanya iwe ngumu?
+P1: Eeh, hiyo ni swali nzuri sana. Let me think kidogo, kuna mambo mengi sana.
+P4: Kwangu, mentor wetu wa programme ndiye alituambia kuhusu huduma za free kwa clinic ya mama na mtoto. Sikujua hata zilikuwa zipo, so sasa najua wapi pa kwenda na nakuja na wenzangu.
+P1: Kuna Jumamosi moja nilikaa nyumbani nikiwa nimekunja uso, nikifikiria kila kitu. Kisha rafiki yangu ambaye pia ana mtoto akaja na kunichukua tukaenda pamoja kukaa na wasichana wengine wa programme. Siku hizi moyo wangu umetulia, naona mbele kuna mwanga.
+MOD: Tueleze kuhusu kurudi shuleni au kuendelea na masomo.
+P5: Usiku mwingi nilikuwa nikilala macho wazi, nikifikiria kesho itakuwaje na mtoto huyu. Moyo ulikuwa mzito kila siku. Lakini sasa nikiamka naona kama kuna matumaini, hata nimeanza kutabasamu tena. Ukitaka kuniita, ni 0754 465 924.
+P5: Mimi nilienda kliniki nikiwa na shilingi mia mbili tu mfukoni, na waliniambia nilipe kitu ambacho sikuwa nacho. Yule dada pale mapokezi alinitazama vizuri akasema niketi, akaongea na mwenzake, wakanipa huduma hata bila kulipa siku ile. Nilitoka nikihisi nimeheshimiwa.
+P5: Ada ya shule iko juu, na mimi kila siku natafuta njia ya kupata hata ya kununua sabuni na unga wa mtoto. Mama yangu anauza mboga lakini haitoshi kwa kila kitu. Nikipata kitu cha kufanya kidogo nitaweza kuendelea.
+MOD: Watu wanaokuzunguka wanakuchukuliaje?
+P4: Mara ya mwisho nilienda clinic, nurse alikuwa mkali sana, alinifokea mbele ya watu wote kwa sababu nilichelewa. Sikuhisi kuheshimiwa kabisa, na hata sikuweza kuuliza maswali yangu.
+P4: Mimi sijui hata kama kuna huduma za family planning kwa vijana kama sisi ni free au tunalipa. Hakuna aliyeniambia, na sijui pa kuuliza hapa kijijini.
+MOD: Unapata msaada wapi?
+P5: Watu hapa mtaani wananiona kama nimeharibika. Nikipita njiani wanaongea nyuma yangu na kusema nimejiletea mwenyewe, hata wengine wananiangalia kama sistahili kukaa nao.
+P1: Kwangu, wale wa nyumbani walinipokea vizuri na kunisaidia kila siku, nashukuru. Lakini siku nilienda kujifungua, yule aliyekuwa kwenye zamu alinitendea kama mtoto mdogo asiyejua kitu, akaniacha nikisubiri masaa mengi bila kuniambia chochote.
+P3: Nikipata mentor wangu wa programme, namwambia kila kitu, na nahisi mzigo unapungua moyoni. Kuna wakati nilikuwa na stress sana na nilihisi niko peke yangu, lakini sasa nikiwa na wasichana wengine wa group tunacheka na najihisi vizuri.
+MOD: Umekuwa ukijisikiaje siku hizi?
+P4: Mimi nataka sana kurudi shule baada ya kujifungua. Nimeambiwa naweza kurudi form three, so nipo tayari kuendelea na masomo yangu ili nimalize secondary.
+P4: I dropped out of school when I got pregnant, but I am now planning to go back to my old school in Kamagambo next term. I really want to finish my KCSE.
+P4: Changamoto yangu kubwa ni kwamba sina mtu wa kukaa na mtoto nikienda kliniki. Nikipata mtu wa kumwangalia hata kwa masaa machache, naweza kwenda bila shida.
+MOD: Ni nini kingefanya huduma ziwe bora kwa mama wachanga?
+P4: Vijana wengi hawajui kuwa kuna huduma za afya kwa mama wachanga bila malipo, na hata wakijua wanaogopa kwenda kwa sababu jamii inawacheka na kuwaita majina mabaya. Tungependa elimu zaidi na watu waache kutuhukumu.
+P4: Naona shule zinapaswa kuwaambia wasichana wazi kuwa wanaweza kurudi darasani baada ya kujifungua. Wengi hawajui sera ipo, so wanadhani ni mwisho wa masomo yao.

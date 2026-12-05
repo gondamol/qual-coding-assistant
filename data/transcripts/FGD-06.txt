@@ -1,0 +1,25 @@
+# id: FGD-06
+# type: FGD, young mothers 20-23
+# synthetic: yes, all people and places invented
+MOD: When you need care for yourself or the baby, what makes it easy or hard to get it?
+P1: What helps me most is the young mothers' group we meet in Ogongo. The mentor there walks with us, and when I am stuck I just call another mother who has been through the same thing.
+P3: When the baby is sick I have to find someone to stay with him at home, and most days there is nobody free. Then I count the coins I have for the ride and the clinic card, and it is never enough, so sometimes I just start on the long road on foot with him on my back for two hours.
+P5: Mm, yes, I agree with what she said. Let us hear from the others also.
+MOD: Tell us about going back to school or staying in school.
+P5: I went there with my card and I was attended to quickly. The lady called me by my name, spoke softly, and explained every step while she examined the baby. When I left I felt that I had been treated like a human being.
+P5: The days I had to attend lessons, my baby was still small and there was no one at home to stay with her. I would sit in class with my mind at home, my heart beating fast, imagining her alone. By evening I was so tired and heavy inside that I could hardly eat.
+P3: Nilipoanza kurudi Kobala Primary School, kila usiku nilikuwa nashindwa kulala. Kifua kilikuwa kizito na nilihisi kama dunia nzima imeniangukia. Siku hizi nimeanza kutabasamu tena na naona kesho inawezekana.
+MOD: How do people around you treat you?
+P4: Honestly, I have been feeling very low and stressed. Sometimes I feel lonely and hopeless, like nothing will ever change for me.
+P5: There is a woman from the programme who comes to my home every week to check on me. She sits with me, listens, and tells me what she went through at my age. Even my friends who also have babies call me so we can talk and encourage each other.
+MOD: Where do you get help or support?
+P5: I was very sad and afraid when I dropped out, because I thought my future was finished. Now that I am back in school and sitting my lessons again, I feel hopeful and more like myself.
+P5: Last month I had nothing at home to give the baby for supper, and my pockets were completely empty. I sold tomatoes by the roadside for three weeks, and now at least I can buy soap and a little flour for us.
+P1: Mimi nilitaka kurudi kwa masomo, lakini ile safari ya masaa matatu kila siku ilinishinda. Ile njia ni ndefu sana na asubuhi unachelewa kila wakati, so nikaacha tu.
+MOD: How have you been feeling lately?
+P2: I am tired and stressed all the time because I have no one to leave the baby with when I go anywhere. And when I walk in the market with her, people point and whisper that I am a small girl who already has a child. It makes me feel ashamed and very lonely.
+P3: Mimi nataka tu kurudi school next term, kwa sababu nataka kumaliza form four yangu. Nimeongea na principal na anasema naweza kurudi, so natumai nitaanza tena.
+P5: When I told them I was expecting, the door was closed to me. The man responsible stopped answering my calls and said it was not his business. Now it is my aunt who gives me a place to sleep and helps me when she can.
+MOD: What would make services work better for young mothers?
+P1: The biggest problem for us in Kanyango is that the health facility is very far and there is no transport. If there were a vehicle or an ambulance for mothers, or if the services came closer, many of us would attend our visits.
+P4: At Kandiege Dispensary I met a girl who had stopped learning when she became pregnant. If there was a clear policy that lets girls like her return and sit for their papers after delivery, many of us would finish what we started.

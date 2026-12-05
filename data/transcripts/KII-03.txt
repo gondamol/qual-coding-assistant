@@ -1,0 +1,19 @@
+# id: KII-03
+# type: KII, programme mentor
+# synthetic: yes, all people and places invented
+MOD: Unapohitaji huduma kwa ajili yako au mtoto, ni nini kinarahisisha au kinafanya iwe ngumu?
+P1: Kwa kweli, wasichana wengi hawajui kama huduma za clinic ni bure, wanafikiri lazima ulipe. Na wakifika, wauguzi wengine wanawafokea na kuwaambia wasubiri hadi jioni, so wengine wanarudi nyumbani bila kuhudumiwa.
+P1: Kuna msichana mmoja ambaye kila asubuhi huwa anaangalia wenzake wakivaa uniform wakienda, halafu anakaa tu kwa mlango kimya. Lakini juzi alipopata nafasi ya kurudi kwa masomo yake, uso wake ulibadilika, anatabasamu na ana matumaini tena.
+MOD: Tueleze kuhusu kurudi shuleni au kuendelea na masomo.
+P1: Unajua mama mchanga akitaka kwenda kazi ama kuhudhuria kikao, anaanza kutafuta kwanza nani atakaa na mtoto. Kama bibi hayuko ama jirani amekataa, basi anakaa tu nyumbani na mipango yote inaisha hapo.
+P1: Msichana mmoja, Otieno ni jina la mtoto wake, aliniambia kuna dada mkubwa wa programme ambaye humpigia simu kila wiki kumuuliza mambo yanaendaje. Anasema akijua kuna mtu anayemkumbuka, anapata nguvu ya kuendelea.
+MOD: Watu wanaokuzunguka wanakuchukuliaje?
+P1: Mama mmoja alikuwa anaenda kujifungua nyumbani kwa mkunga kwa sababu alidhani hospitali ni ya pesa nyingi. Baadaye mtu alipomwambia kuna huduma ya bure kwa wajawazito kwa facility ya karibu, alishangaa sana.
+MOD: Unapata msaada wapi?
+P1: Ah, kwa sasa napata msaada kidogo kidogo tu, Madam Auma ndiye huwa ananiambia niende wapi, lakini sijui sana.
+P1: Msichana mmoja alikuwa ameacha kuvaa sare kwa miaka miwili baada ya kujifungua. Mwaka huu amerudi kuketi kwenye benchi na wenzake wa zamani, na anasema anataka kumaliza kidato cha nne.
+MOD: Umekuwa ukijisikiaje siku hizi?
+P1: Mama mmoja alisema kuna kituo cha vijana kinachotoa huduma za uzazi wa mpango, lakini hakuwahi kujua kiko wapi hasa. Alipoambiwa ni upande wa pili wa mji, alisema ni safari ya masaa mawili na hawezi kwenda.
+P1: Eeh, niko poa tu, mambo ni sawa sawa, tunaendelea.
+MOD: Ni nini kingefanya huduma ziwe bora kwa mama wachanga?
+P1: Sawa kabisa, nadhani ni vizuri sana tukiendelea kuzungumza na kusikilizana kama hivi.

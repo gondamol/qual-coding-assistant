@@ -1,0 +1,19 @@
+# id: KII-04
+# type: KII, programme mentor
+# synthetic: yes, all people and places invented
+MOD: When you need care for yourself or the baby, what makes it easy or hard to get it?
+P1: There is a girl I mentor, Wairimu, who stopped walking through the market near her home after she had the baby. Whenever she passes the water point, the women go quiet and look her up and down, and one even told her she had thrown her life away.
+P1: One of my girls was so determined that she went back to her books when her baby was only four months old. She is now sitting in the final year and says she will not let this stop her from finishing.
+MOD: Tell us about going back to school or staying in school.
+P1: Ah, mimi niliambiwa tu niende kwa ile place kwa mtaa, ati kuna huduma ya watoto. Nilipofika, mtu alinipeleka tu kwa mlango mwingine bila kuniangalia, na hakuna aliyeniambia kama ni bure au lazima nilipe, so nikarudi nyumbani.
+P1: I felt very low and worried all the time because I had no idea where to go for family planning, and I did not even know if the services at Okumu dispensary were for girls like me. That confusion left me feeling alone and hopeless.
+MOD: How do people around you treat you?
+P1: The girl I mentioned earlier was told by the head that the gate was closed to her for good. She sat at home for two years watching her age-mates wear uniform every morning, until the new policy let her return.
+MOD: Where do you get help or support?
+P1: Yes, you can reach me on 0719 817 845 if you need anything else about the programme.
+P1: Many of the girls I meet just assume that everything at the hospital is paid for, so they stay at home. Others keep going to the wrong place because nobody has shown them which door to knock on.
+MOD: How have you been feeling lately?
+P1: Some girls tell me they skipped the visit because their pockets were empty that week, yet later they learned that the same visit would have cost them nothing at all. If only someone had explained that earlier, they would have gone.
+P1: Mm, okay, yes, I understand. Thank you for asking, let us continue.
+MOD: What would make services work better for young mothers?
+P1: I think we should have more mentors and groups of young mothers who meet regularly, so the girls can learn from each other and from programme staff who check on them.

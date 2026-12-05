@@ -1,0 +1,25 @@
+# id: FGD-03
+# type: FGD, adolescent mothers 15-19
+# synthetic: yes, all people and places invented
+MOD: When you need care for yourself or the baby, what makes it easy or hard to get it?
+P3: Honestly, I can only go to the clinic when my aunt agrees to keep the baby, otherwise I have nobody to leave him with. And when I reach there, the nurses shout at us young mothers and sometimes send us back without seeing us.
+P5: Kwangu, kituo cha afya kiko upande wa pili wa mto. Nikiamka alfajiri ndio nafika saa sita mchana, na mara nyingine nikifika wamefunga tayari.
+P2: For me it is the same, I must find someone to hold the baby before I can even leave the house. Then at the facility the nurse was very kind last time, she greeted me, spoke softly and took me to a private room.
+MOD: Tell us about going back to school or staying in school.
+P3: When I was struggling with my books after delivery, there was this older girl who also had a child and finished form four. She would call me every Sunday, share her notes and tell me, 'You can make it, I did.' That is why I am still in school.
+P3: Yes, I agree with what the others have said. Mzee Odinga, our neighbour, always says these discussions are good.
+P3: The hospital is too far for me, and the matatu is not regular. When I finally arrive, the nurses make us wait the whole day and talk rudely to us.
+MOD: How do people around you treat you?
+P3: I wanted to go back to school but I did not know that the government allows girls to return after delivery. Nobody told me where to apply, and the school is a long way from home, so I just stayed at home.
+P1: When I pass by the borehole, the women suddenly stop talking and look at me from head to toe. Some tell their daughters, 'Don't end up like that one,' loud enough for me to hear.
+MOD: Where do you get help or support?
+P5: I have no income, and sometimes we sleep without proper food. The mentor from our programme taught me to make soap with other young mothers, and now I earn a little to buy the baby's needs.
+P5: That is true, I think we have all said something similar.
+P3: At the clinic they treat us well, they respect our privacy and explain everything. The nurse never makes me feel like a child.
+MOD: How have you been feeling lately?
+P3: We do not have money at home. Even buying soap and milk for the baby is a struggle every week.
+P1: When I went for my check-up, the nurse told me I should be at school and not at the clinic, and she sent me away without help. I have not gone back to school because I stopped when I was five months pregnant.
+P1: Moraa here sells vegetables, and I would like to start something small like that. I need capital because I currently depend on piece work and earn very little.
+MOD: What would make services work better for young mothers?
+P3: Thank you, that is a good point and I agree with it.
+P4: Yes, I think we have covered most of it. Thank you for listening to us today.

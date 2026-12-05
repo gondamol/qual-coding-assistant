@@ -1,0 +1,19 @@
+# id: KII-02
+# type: KII, community health promoter
+# synthetic: yes, all people and places invented
+MOD: Unapohitaji huduma kwa ajili yako au mtoto, ni nini kinarahisisha au kinafanya iwe ngumu?
+P1: Kwa kweli wasichana wengi wanapata ugumu kwa sababu wazazi wao wanawakataa na baba wa mtoto anakimbia jukumu. Jamii inawasema vibaya na kuwanyooshea vidole wakipita njiani. Zaidi ya hayo, kliniki iko mbali sana, na nauli ya kufika huko ni shida kubwa.
+P1: Kuna msichana mmoja nilimtembelea, nyumbani kwake sufuria ilikuwa tupu jioni nzima. Alisema akienda kliniki, inabidi aache kununua unga wa kesho, kwa hiyo mara nyingi hukaa nyumbani tu.
+MOD: Tueleze kuhusu kurudi shuleni au kuendelea na masomo.
+P1: Wairimu, mmoja wa wasichana ninaowahudumia, alikuwa na ndoto ya kuendelea na masomo. Lakini mama yake huuza mboga kidogo tu, na kila mwezi wanakosa kabisa kiasi cha kununua sare na vitabu vyake.
+P1: Mara nyingi msaada unategemea familia. Wasichana wenye mama au shangazi wanaowasaidia wanaendelea vizuri, lakini wale ambao wazazi wamewafukuza na baba wa mtoto amepotea wanabaki peke yao.
+MOD: Watu wanaokuzunguka wanakuchukuliaje?
+P1: One girl told me she sold her small piece of land and her goats just so she could sit the final papers, and now at home they have nothing left to sell. She keeps looking for any casual work in the village to cover the cost of the books and uniforms she still needs.
+MOD: Unapata msaada wapi?
+P1: Kuna msichana alinieleza kwamba jirani yake ambaye pia alijifungua mapema alimpeleka kwenye kituo cha afya kila Alhamisi. Huko akagundua kwamba chanjo za mtoto na ushauri wa uzazi wa mpango hutolewa bila malipo, jambo ambalo hakuwahi kulisikia kabla.
+P1: Ahsante sana, nimekuelewa. Nitaendelea kufuatilia hilo.
+MOD: Umekuwa ukijisikiaje siku hizi?
+P1: Sawa tu, poa. Asante kwa kuuliza, tuendelee na swali lingine.
+P1: Msichana mmoja alipewa kadi ya kliniki, lakini hakuwahi kuitumia kwa sababu hakuwa na uhakika kama ni kwa wote au ni kwa wenye ndoa tu. Pia alisema akipita sokoni wanawake wanamwangalia kwa macho ya dharau na kunong'ona, hivyo anaepuka kuuliza mtu yeyote.
+MOD: Ni nini kingefanya huduma ziwe bora kwa mama wachanga?
+P1: Kwanza, usafiri ni tatizo kubwa. Wasichana wengi wanatembea zaidi ya saa mbili kufika kituo cha afya, na boda boda ni ghali. Kituo kingekuwa karibu na vijiji vyao, wangekuja mara kwa mara.

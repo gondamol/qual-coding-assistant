@@ -1,0 +1,26 @@
+# id: FGD-02
+# type: FGD, adolescent mothers 15-19
+# synthetic: yes, all people and places invented
+# attendance: Awuor
+MOD: Unapohitaji huduma kwa ajili yako au mtoto, ni nini kinarahisisha au kinafanya iwe ngumu?
+P4: Kuna siku nalala usiku macho wazi nikiwaza mtoto atakula nini kesho, na wenzangu wa umri wangu wako wanavaa sare asubuhi. Moyo unauma sana, najiuliza kama maisha yangu yamekwisha.
+P2: Siku moja nilienda kliniki, wale wahudumu wakaniangalia kuanzia juu hadi chini kisha wakasema, 'Mtoto anamlea mtoto.' Nilitoka pale nimenyamaza, nikiwa na moyo mzito, na sikutaka kurudi tena.
+P3: Kuna dada mmoja mkubwa anayekuja kunitembelea kila wiki nyumbani. Anaketi nami, ananionyesha jinsi ya kumshika mtoto, na ananipa moyo, nahisi si peke yangu.
+MOD: Tueleze kuhusu kurudi shuleni au kuendelea na masomo.
+P4: Shida yangu kubwa ni kwamba sina pesa. Hata kununua sabuni na maziwa ya mtoto ni shida, na sina kazi yoyote ya kuniingizia kipato.
+P5: Sikujua kama kuna huduma za bure kwa akina mama vijana, na kituo cha afya kiko mbali sana, nalazimika kutembea masaa mawili kufika huko.
+P5: Mama yangu amenisaidia sana tangu nilipojifungua. Ananipikia, ananishauri, na anasimama nami wakati wote, na hata baba yangu amekubali hali hii.
+MOD: Watu wanaokuzunguka wanakuchukuliaje?
+P1: Nekesa alipogundua mimba, aliondoka kijijini usiku mmoja na hakuna aliyemuuliza anaishi wapi tena. Nyumbani walifunga mlango na wakamwambia atafute pa kwenda, hadi leo hawajampigia simu.
+P1: Siku ile niliingia wodini, mhudumu alinikaribisha vizuri, akaniita kwa jina langu, akanieleza kila hatua kwa upole. Nilihudumiwa haraka na nikaondoka nikiwa nimeridhika.
+MOD: Unapata msaada wapi?
+P4: Mmm, ni swali zuri. Nitafikiri kidogo kabla ya kujibu.
+P2: Wauguzi wa kituo cha afya cha hapa wananiheshimu na hawanifanyi nisubiri kwa muda mrefu. Wananisikiliza na kunijibu kwa upole kila ninapoenda.
+P2: Nilipata kujua kuhusu kliniki ya vijana kwa bahati tu, rafiki yangu alinitajia mwezi uliopita. Kama si yeye, bado ningekuwa napanga foleni kwenye kituo kikubwa nikidhani ndiko pekee.
+MOD: Umekuwa ukijisikiaje siku hizi?
+P1: Kerubo hapa, kusema kweli, kliniki wanasema huduma ni bure lakini sijui ni zipi hasa, na wahudumu wengine hunijibu kwa ukali nikiuliza. Sijui nimwulize nani tena.
+P5: Nikienda kliniki au kwenye mkutano, mtoto lazima aende nami mgongoni kwa sababu hakuna mtu wa kukaa naye nyumbani. Mara nyingi nashindwa kwenda kabisa kwa sababu hiyo.
+P5: My friend Nekesa only learned last month that the youth corner at the health centre offers family planning for girls our age. All this time we thought you had to be married to go, and nobody had ever explained it to us.
+MOD: Ni nini kingefanya huduma ziwe bora kwa mama wachanga?
+P4: Awuor alikwenda kujifungua na akaachwa kwenye kitanda kwa masaa mengi bila mtu kumwangalia. Alipoomba msaada, akaambiwa angoje, na mpaka leo anasema hataki kurudi huko.
+P5: Kituo cha afya kiko upande wa pili wa mto, na njia ni ndefu kiasi kwamba nikitoka asubuhi nafika adhuhuri nikiwa nimechoka na mtoto mgongoni. Kama kungekuwa na kimoja karibu na kijiji chetu, ningekuwa naenda mara kwa mara.
