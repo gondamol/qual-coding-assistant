@@ -43,3 +43,62 @@ def test_v2_self_intro_place_after_preposition_and_lowercase_facility():
 def test_v2_keeps_common_capitalised_words():
     s = scrub("I was in Form Two in March, and we speak in English.")
     assert s.text == "I was in Form Two in March, and we speak in English."
+
+
+def test_sentence_start_lookback_matches_full_prefix_scan():
+    # The bounded look-behind must give the same answer as searching the whole prefix,
+    # including whitespace runs longer than the window. Synthetic text only.
+    import random
+
+    from qual_coder.pii import SENTENCE_START, _starts_sentence
+
+    rng = random.Random(7)
+    pieces = [
+        "Word",
+        "word",
+        " ",
+        "  ",
+        "\n",
+        ".",
+        "!",
+        "?",
+        ":",
+        '"',
+        ",",
+        "\t",
+        " " * 250,
+        "x" * 210,
+    ]
+    for _ in range(200):
+        text = "".join(rng.choice(pieces) for _ in range(rng.randint(0, 40)))
+        for pos in range(len(text) + 1):
+            assert _starts_sentence(text, pos) == bool(SENTENCE_START.search(text[:pos])), (
+                text,
+                pos,
+            )
+
+
+def test_long_text_scrub_is_unchanged_and_linear():
+    # A long synthetic transcript: same result as scrubbing the paragraph alone, repeated.
+    para = 'The CHV visited Kisumu ward on Monday. Mama said the clinic was far and Ochieng helped her.   Wanjiku asked. "  Baraka came\n Juma left: Otieno stayed! '
+    one = scrub(para).text
+    assert scrub(para * 500).text == one * 500
+
+
+def test_national_id_numbers_after_a_cue():
+    # Synthetic numbers, not real people.
+    for text, secret in [
+        ("My ID 31234567 was lost.", "31234567"),
+        ("ID number: 3123456 for the form.", "3123456"),
+        ("Nimepoteza kitambulisho namba 29876543 jana.", "29876543"),
+        ("Namba ya ID 23456789 iko kwa chief.", "23456789"),
+        ("Her national id no. 12345678 is on the card.", "12345678"),
+    ]:
+        s = scrub(text)
+        assert secret not in s.text, text
+        assert "[ID]" in s.text and ("ID", secret) in s.found
+
+
+def test_numbers_that_are_not_ids_are_kept():
+    for text in ["BP was 145/92 and sugar 7.8 today.", "She is 54 years old with 3 children."]:
+        assert scrub(text).text == text
