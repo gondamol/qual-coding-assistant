@@ -1,7 +1,7 @@
 """Remove identifying details from transcript text before it goes to any model.
 
 Rule-based, so it is predictable and runs offline:
-  - phone numbers and email addresses;
+  - phone numbers, email addresses and national ID numbers after a cue ("ID 12345678");
   - people's names: the session's attendance list (facilitators have one), a list of common
     Kenyan first names, and names after a cue ("naitwa Akinyi", "nurse Otieno", "Mama Atieno");
   - schools, health facilities and villages named with a pattern ("Kobala Primary School",
@@ -20,6 +20,10 @@ from dataclasses import dataclass, field
 
 PHONE = re.compile(r"(?<!\d)(?:\+?254[\s-]?|0)[17]\d{2}[\s-]?\d{3}[\s-]?\d{3}(?!\d)")
 EMAIL = re.compile(r"\b[\w.+-]+@[\w-]+\.[\w.]+\b")
+# National ID numbers (7 or 8 digits) after a cue, as in feedback-triage's scrubber.
+NATIONAL_ID = re.compile(
+    r"\b(?:ID|id|kitambulisho|national id|namba ya id)\s*(?:no\.?|number|namba)?\s*:?\s*(\d{7,8})\b"
+)
 
 # Common first names in western and central Kenya (Luo, Luhya, Kikuyu, Kalenjin, Kamba,
 # Swahili, Christian and Muslim names). Not exhaustive by design.
@@ -100,6 +104,7 @@ def scrub(
         return pattern.sub(repl, s)
 
     out = sub(EMAIL, "EMAIL", text)
+    out = sub(NATIONAL_ID, "ID", out, group=1)
     out = sub(PHONE, "PHONE", out)
     out = sub(INSTITUTION, "PLACE", out)
     out = VILLAGE.sub(
@@ -161,6 +166,19 @@ PERSON_NEXT = re.compile(
 )
 CAP_WORD = re.compile(r"(?<![\w\[])([A-Z][a-z]{2,})(?![\w\]])")
 SENTENCE_START = re.compile(r"(?:^|[.!?:]\s+|\n|\"\s*)$")
+# SENTENCE_START is anchored at the end of the text before a word, and only ever looks at the
+# last non-space character plus the whitespace after it. Searching a bounded tail instead of
+# the whole prefix keeps scrubbing linear in the text length (it was quadratic).
+LOOKBACK = 200
+
+
+def _starts_sentence(text: str, pos: int) -> bool:
+    """SENTENCE_START.search(text[:pos]), without copying and scanning the whole prefix."""
+    lo = max(0, pos - LOOKBACK)
+    if lo and text[lo:pos].isspace():
+        # A whitespace run longer than the window: start just before its first character.
+        lo = max(0, len(text[:pos].rstrip()) - 1)
+    return SENTENCE_START.search(text, lo, pos) is not None
 
 
 def _capitalised(text: str, found: list, vocabulary: set[str]) -> str:
@@ -169,8 +187,7 @@ def _capitalised(text: str, found: list, vocabulary: set[str]) -> str:
         # A word people also write in lowercase in the same transcripts is an ordinary word.
         if word in COMMON_CAPS or word.lower() in vocabulary:
             return word
-        before = text[: m.start()]
-        if SENTENCE_START.search(before) and not PERSON_NEXT.match(text[m.end() :]):
+        if _starts_sentence(text, m.start()) and not PERSON_NEXT.match(text[m.end() :]):
             return word
         found.append(("NAME", word))
         return "[NAME]"
